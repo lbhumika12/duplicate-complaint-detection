@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+.env
+*.pkl
+*.h5
+*.pt
+node_modules/
+build/
+dist/
+*.log
+.DS_Store

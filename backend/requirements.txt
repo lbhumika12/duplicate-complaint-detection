@@ -1,0 +1,17 @@
+# backend/requirements.txt
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+python-dotenv
+sentence-transformers
+langdetect
+deep-translator
+scikit-learn
+hdbscan
+geopy
+httpx
+twilio          # for OTP SMS
